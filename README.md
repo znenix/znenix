@@ -9,7 +9,7 @@
 
 ## 📊 Contribution Graph
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=znenix&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true)
-
+-->
 ---
 
 ## 🔗 Connect with me:
@@ -23,7 +23,7 @@
   <a href="mailto:asadbekcode@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-</p> -->
+</p> 
 
 ---
 
